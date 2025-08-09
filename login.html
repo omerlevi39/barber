@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <title>התחברות</title>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+  <script defer src="data.js"></script>
+
+</head>
+<body>
+
+  <header class="shell topbar">
+    <div class="brand">
+      <div class="logo">✂️</div>
+      <div class="title">Almog Asaf Barbershop</div>
+    </div>
+    <nav class="nav">
+      <a id="navRegister" class="btn ghost" href="register.html">הרשמה</a>
+      <a id="navLogin" class="btn ghost" href="login.html">התחברות</a>
+      <a id="navSchedule" class="btn ghost" href="schedule.html">קביעת תור</a>
+      <a id="navAdmin" class="btn ghost" href="admin.html">ניהול</a>
+      <a id="navLogout" class="btn ghost" href="#">התנתקות</a>
+    </nav>
+  </header>
+
+  <main class="shell centered">
+    <section class="card panel narrow centered">
+      <h1>התחברות</h1>
+      <form id="loginForm" class="grid2">
+        <label class="span2">טלפון<input required name="phone" pattern="^[0-9+\-\s]{7,}$" placeholder="05..."></label>
+        <label class="span2">סיסמה (4 ספרות)<input required name="pin" pattern="^[0-9]{4}$" placeholder="****"></label>
+        <button type="submit" class="btn primary span2">התחבר</button>
+      </form>
+      <p id="loginStatus" class="muted"></p>
+    </section>
+  </main>
+</body>
+</html>

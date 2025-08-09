@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <title>קביעת תור</title>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+  <script defer src="data.js"></script>
+
+</head>
+<body>
+
+  <header class="shell topbar">
+    <div class="brand">
+      <div class="logo">✂️</div>
+      <div class="title">Almog Asaf Barbershop</div>
+    </div>
+    <nav class="nav">
+      <a id="navRegister" class="btn ghost" href="register.html">הרשמה</a>
+      <a id="navLogin" class="btn ghost" href="login.html">התחברות</a>
+      <a id="navSchedule" class="btn ghost" href="schedule.html">קביעת תור</a>
+      <a id="navAdmin" class="btn ghost" href="admin.html">ניהול</a>
+      <a id="navLogout" class="btn ghost" href="#">התנתקות</a>
+    </nav>
+  </header>
+
+  <main class="shell centered">
+    <section class="card panel centered">
+      <h1>לוח תורים — החודש</h1>
+      <div class="legend">
+        <span class="chip free">פנוי</span>
+        <span class="chip booked">תפוס</span>
+      </div>
+      <div id="scheduleGrid" class="calendar centered"></div>
+    </section>
+
+    <section class="card panel narrow centered">
+      <h2>פרטי התור</h2>
+      <form id="bookingForm" class="grid2">
+        <label>שם מלא<input id="fullName" required></label>
+        <label>טלפון<input id="phone" required></label>
+        <label>תספורת
+          <select id="withCuts">
+            <option value="no">בלי גזירות (30 דק׳)</option>
+            <option value="yes">עם גזירות (40 דק׳)</option>
+          </select>
+        </label>
+        <label>תאריך ושעה<input id="chosenSlot" readonly></label>
+        <button type="submit" class="btn primary span2">קבע תור — 40₪</button>
+      </form>
+      <p id="bookStatus" class="muted"></p>
+    </section>
+  </main>
+</body>
+</html>

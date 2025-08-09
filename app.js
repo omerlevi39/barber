@@ -1,0 +1,1 @@
+window.App = { init(){ console.log('V8.1 ready'); } }; App.init();

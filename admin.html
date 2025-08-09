@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <title>ניהול</title>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+  <script defer src="data.js"></script>
+
+</head>
+<body>
+
+  <header class="shell topbar">
+    <div class="brand">
+      <div class="logo">✂️</div>
+      <div class="title">Almog Asaf Barbershop</div>
+    </div>
+    <nav class="nav">
+      <a id="navRegister" class="btn ghost" href="register.html">הרשמה</a>
+      <a id="navLogin" class="btn ghost" href="login.html">התחברות</a>
+      <a id="navSchedule" class="btn ghost" href="schedule.html">קביעת תור</a>
+      <a id="navAdmin" class="btn ghost" href="admin.html">ניהול</a>
+      <a id="navLogout" class="btn ghost" href="#">התנתקות</a>
+    </nav>
+  </header>
+
+  <main class="shell centered">
+    <section class="card panel centered">
+      <h1>כל התורים</h1>
+      <div class="toolbar centered">
+        <label>תאריך: <input type="date" id="adminDate"></label>
+      </div>
+      <div id="adminList" class="list"></div>
+      <div class="toolbar centered">
+        <button id="exportJson" class="btn outline">ייצוא JSON</button>
+        <button id="exportMsg" class="btn primary">העתקה להודעת וואטסאפ</button>
+        <a id="downloadLink" class="btn ghost" style="display:none">הורדה</a>
+      </div>
+      <textarea id="msgOutput" class="msg-box" readonly></textarea>
+    </section>
+  </main>
+</body>
+</html>
